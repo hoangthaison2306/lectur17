@@ -6,11 +6,11 @@ double price;
 printf("Original price of item: ");
 scanf("%lf", &price);
 
-double discountamt = price * DISCOUNT_RATE;
-double priceafterDiscount = price - discountamt;
+float discountamt = price * DISCOUNT_RATE;
+float priceafterDiscount = price - discountamt;
 
-printf("Discount amount: %lf\n", discountamt);
-printf("Price after discount: %lf\n", priceafterDiscount);
+printf("Discount amount: %.2f\n", discountamt);
+printf("Price after discount: %.2f\n", priceafterDiscount);
 
 return 0;
 }
